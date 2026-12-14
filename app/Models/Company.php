@@ -22,6 +22,11 @@ class Company extends Model
         'address',
         'status',
         'logo',
+        'show_payments_on_os_pdf',
+    ];
+
+    protected $casts = [
+        'show_payments_on_os_pdf' => 'boolean',
     ];
 
     protected $appends = ['logo_url'];
